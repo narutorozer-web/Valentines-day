@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./Styles/styles.css">
+    <script src="./script.js" defer></script>
+    <style>
+        /* Add your existing styles here */
+
+        /* Additional style for the note */
+        .made-with-love {
+            position: fixed;
+            bottom: 10px; /* Adjust this value to move it closer to the bottom */
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+            color: #777;
+        }
+
+        .github-link {
+            color: #3498db;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="content-wrapper">
+        <div class="container">
+            <div>
+                <h1 class="header_text">Will you be my valentine? hehe</h1>
+            </div>
+            <div class="gif_container">
+                <img src="https://64.media.tumblr.com/44437aaa3af65ef5b5dc25b2cf1e81d1/6acc7d78ea83e207-45/s400x600/5b30035952803850ed3136fbe760ceff97ee8d19.gif" alt="Cute animated illustration">
+            </div>
+            <div class="buttons">
+                <button class="btn" id="yesButton" onclick="nextPage()">Yes</button>
+                <button class="btn" id="noButton" onmouseover="moveButton()">No</button>
+            </div>
+        </div>
+        
+        <div class="floating-texts">
+            <!-- floating hearts -->
+            <div class="floating-hearts" aria-hidden="true">
+                <span class="heart" style="--i:1">y</span>
+                <span class="heart" style="--i:2">o</span>
+                <span class="heart" style="--i:3">u</span>
+                <span class="heart" style="--i:4">❤</span>
+                <span class="heart" style="--i:5">a</span>
+                <span class="heart" style="--i:6">r</span>
+                <span class="heart" style="--i:7">e</span>
+                <span class="heart" style="--i:8">❤</span>
+                <span class="heart" style="--i:9">m</span>
+                <span class="heart" style="--i:10">y</span>
+                <span class="heart" style="--i:11">❤</span>
+                <span class="heart" style="--i:12">w</span>
+                <span class="heart" style="--i:13">o</span>
+                <span class="heart" style="--i:14">r</span>
+                <span class="heart" style="--i:15">l</span>
+                <span class="heart" style="--i:16">d</span>
+            </div>
+            <span class="floating-text">Mudhal nee Mudivum nee</span>
+            <span class="floating-text">my heart would stop before you</span>
+            <span class="floating-text">i will never leave you</span>
+            <span class="floating-text">I cherish you</span>
+            <span class="floating-text">You make me happy</span>
+            <span class="floating-text">I'm crazy about you</span>
+            <span class="floating-text">You're wonderful</span>
+            <span class="floating-text">I care about you</span>
+            <span class="floating-text">You're amazing</span>
+        </div>
+        
+        <p class="made-with-love">
+            Made with love and a sprinkle of creativity by Joshua 💖✨. 
+            <a href="" class="github-link" target="_blank"></a>.
+        </p>
+    </div>
+</body>
+</html>
